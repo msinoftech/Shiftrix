@@ -74,7 +74,6 @@ const AboutSection: React.FC<AboutSectionProps> = ({
               alt="Shiftrix moving companies"
               width={720}
               height={560}
-              loading="lazy"
               className="w-full h-full min-h-[280px] sm:min-h-[360px] object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
             />
             <div

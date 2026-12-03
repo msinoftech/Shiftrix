@@ -131,7 +131,7 @@ export default function Footer() {
         {/* Footer Bottom */}
         <div className="border-t border-gray-300 py-4">
           <div className="relative">
-            <p>© 2025 {APP_NAME} Moving Services. All rights reserved. | Calgary, AB</p>
+            <p>© 2025 {APP_NAME}. All rights reserved.</p>
           </div>
         </div>
       </div>

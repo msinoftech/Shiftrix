@@ -938,7 +938,7 @@ export const blogs: Blog[] = [
     <p>Local movers provide the services you need, not packages you don't.</p>
     <p>If you need only Professional Packing and Loading service, they will charge for that.</p>
     <p>If your need is safe transport, you can hire a driver and truck only.</p>
-    <p>Also, if you are shifting any furniture that needs protection, you can ask them to bring the <a href='${BASE_URL}/blog/essential-furniture-moving-supplies'>essential furniture moving supplies</a>.</p>
+    <p>Also, if you are shifting any furniture that needs protection, you can ask them to bring the <a href='${BASE_URL}/blog/furniture-moving-supplies-checklist'>essential furniture moving supplies</a>.</p>
 
     <h3>Cost-Effective for Short-Distance Moves</h3>
     <p>Short local moves are often priced hourly, which usually costs less than long-distance flat-rate pricing.</p>
@@ -1149,7 +1149,7 @@ export const blogs: Blog[] = [
 
     <h3>Moving Furniture Safely Through Narrow Hallways</h3>
     <p>To protect a piece, a clear route and team coordination become important when everyone knows in advance when to stop, lift, or change direction.</p>
-    <p>The right equipment and <a href='${BASE_URL}/blog/furniture-moving-supplies'>essential furniture supplies</a> also play a bigger role in protecting furniture during loading, transport, and unloading.</p>
+    <p>The right equipment and <a href='${BASE_URL}/blog/furniture-moving-supplies-checklist'>essential furniture supplies</a> also play a bigger role in protecting furniture during loading, transport, and unloading.</p>
     <p>If a heavy piece of furniture is detachable, it's easier and safer to move in parts.</p>
 
     <h3>Handling Stairs</h3>

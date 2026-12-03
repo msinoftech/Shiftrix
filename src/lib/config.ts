@@ -7,7 +7,7 @@ export const contactInfo = {
   logo: `/shiftrix-logo.webp`,
   phone: "+14034729110",
   email: "info.shiftrix@gmail.com",
-  address: "120 Dawson wharf view Chestermere"
+  address: "120 Dawson Wharf View, Chestermere, AB T1X 2W1"
 };
 
 export const socialLinks = [

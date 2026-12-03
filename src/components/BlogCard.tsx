@@ -32,7 +32,6 @@ export default function BlogCard({ post }: { post: Blog }) {
           alt={post.title}
           width={400}
           height={240}
-          loading="lazy"
           className="aspect-[3/2] w-full object-cover transition-transform duration-500 group-hover:scale-105"
         />
         <div className="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-gray-900/50 to-transparent" />

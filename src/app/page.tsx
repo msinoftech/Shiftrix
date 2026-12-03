@@ -9,8 +9,6 @@ import { testimonials } from "@/lib/testimonials";
 import { whyhireus } from "@/lib/whyhireus";
 
 import BlogCard from "@/components/BlogCard";
-//import ContactForm from "@/components/ContactForm";
-//import ContactSection from "@/components/ContactSection";
 import AboutSection from "@/components/AboutSection";
 import ProcessSection from "@/components/ProcessSection";
 import WhyHireSection from "@/components/whyhireSection";
