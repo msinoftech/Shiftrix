@@ -2,12 +2,10 @@ import type { Metadata } from "next";
 import Script from "next/script";
 import { APP_NAME, BASE_URL, contactInfo  } from "@/lib/config";
 import Link from "next/link";
-
 import MovingForm from "@/components/movingForm";
 import { getLatestBlogs } from "@/lib/data";
 import { testimonials } from "@/lib/testimonials";
 import { whyhireus } from "@/lib/whyhireus";
-
 import BlogCard from "@/components/BlogCard";
 import AboutSection from "@/components/AboutSection";
 import ProcessSection from "@/components/ProcessSection";
@@ -17,19 +15,19 @@ import { FaqSection } from "@/components/FaqSection";
 import HeroSection from "@/components/HeroSection";
 import ServiceCard from "@/components/ServiceCard";
 
-
 const { phone, email, address } = contactInfo;
 const phoneHref = `tel:${phone.replace(/[^+\d]/g, "")}`;
+
 export const metadata: Metadata = {
-  title: `Moving Company Calgary | Local & Long Distance Movers | ${APP_NAME}`,
-  description: "Looking for a trusted moving company in Calgary? Shiftrix offers professional residential, commercial, and long-distance moving services. Get a free quote today.",
+  title: `Shiftrix Moving Company | Your Trusted Calgary Movers`,
+  description: "Looking to hire professional movers in Calgary? Call Shiftrix for a licensed, insured and affordable moving service. Get a free transparent quote.",
   keywords: [ "moving companies, moving agency, moving services, local moving companies, affordable moving companies calgary, packing and moving companies, reputable moving companies, same day moving companies, reliable moving company"],
   alternates: {
     canonical: `${BASE_URL}`,
   },
   openGraph: {
-    title: `Moving Company Calgary | Local & Long Distance Movers | ${APP_NAME}`,
-    description: "Looking for a trusted moving company in Calgary? Shiftrix offers professional residential, commercial, and long-distance moving services. Get a free quote today.",
+    title: `Shiftrix Moving Company | Your Trusted Calgary Movers`,
+    description: "Looking to hire professional movers in Calgary? Call Shiftrix for a licensed, insured and affordable moving service. Get a free transparent quote.",
     url: `${BASE_URL}`,
     type: "website",
     siteName: `${APP_NAME}`,
@@ -39,7 +37,7 @@ export const metadata: Metadata = {
         url: `${BASE_URL}/shiftrix-mover-and-packer.jpg`,
         width: 1200,
         height: 630,
-        alt: "Trusted Moving Company in Calgary",
+        alt: "moving companies",
       },
     ],
   },
@@ -47,8 +45,8 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: `${BASE_URL}`,
     creator: `${BASE_URL}`,
-    title: `Moving Company Calgary | Local & Long Distance Movers | ${APP_NAME}`,
-    description: "Looking for a trusted moving company in Calgary? Shiftrix offers professional residential, commercial, and long-distance moving services. Get a free quote today.",
+    title: `Shiftrix Moving Company | Your Trusted Calgary Movers`,
+    description: "Looking to hire professional movers in Calgary? Call Shiftrix for a licensed, insured and affordable moving service. Get a free transparent quote.",
     images: `${BASE_URL}/shiftrix-mover-and-packer.jpg`,
   },
 };
@@ -165,8 +163,8 @@ const homeschemaData = {
       "@type": "WebPage",
       "@id": `${BASE_URL}/#webpage`,
       "url": `${BASE_URL}`,
-      "name": "Moving Company Calgary | Local & Long Distance Movers | Shiftrix",
-      "description": "Professional moving services in Calgary for residential, commercial, local, long-distance and furniture moves. Get a free moving quote from Shiftrix.",
+      "name": "Shiftrix Moving Company | Your Trusted Calgary Movers",
+      "description": "Looking to hire professional movers in Calgary? Call Shiftrix for a licensed, insured and affordable moving service. Get a free transparent quote.",
       "isPartOf": {
         "@id": `${BASE_URL}/#website`
       },
@@ -282,9 +280,9 @@ const homeschemaData = {
       <section className="relative overflow-hidden py-10 md:py-20">        
         <div className="container mx-auto px-4">
           <div className="space-y-4 max-w-5xl mx-auto text-center">
-            <p className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-indigo-600">Services</p>
-            <h2 className="text-2xl md:text-4xl font-bold">Customized Moving Services for Every Relocation Need</h2>
-            <p>As a trusted moving agency, our team has a strong track record of 5+ years providing tailored relocation solutions in Calgary, from careful packing and secure loading to safe transportation and on-time delivery. We focus on efficiency, safety, and customer satisfaction.</p>
+            <p className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-indigo-600">Our Services Packages</p>
+            <h2 className="text-2xl md:text-4xl font-bold">Customized for Your Moving Requirements</h2>
+            <p>We are one of the established moving companies in Calgary, serving for over 5 years, and provide a complete solution, including packing, loading, and transport, on demand for deliveries. We focus on efficiency, safety, and customer satisfaction.</p>
           </div>
 
           <div className="relative grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-12">
@@ -327,18 +325,9 @@ const homeschemaData = {
       </section>
 
       <section className="relative overflow-hidden py-14 md:py-24">
-        <div
-          aria-hidden
-          className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_left,_var(--brand-indigo-50),_transparent_55%),radial-gradient(ellipse_at_bottom_right,_#eef2ff,_transparent_50%)]"
-        />
-        <div
-          aria-hidden
-          className="absolute top-1/4 -left-24 h-72 w-72 rounded-full bg-indigo-400/15 blur-3xl animate-float-slow"
-        />
-        <div
-          aria-hidden
-          className="absolute bottom-0 right-0 h-80 w-80 rounded-full bg-indigo-600/10 blur-3xl animate-float-reverse"
-        />
+        <div aria-hidden className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_left,_var(--brand-indigo-50),_transparent_55%),radial-gradient(ellipse_at_bottom_right,_#eef2ff,_transparent_50%)]"/>
+        <div aria-hidden className="absolute top-1/4 -left-24 h-72 w-72 rounded-full bg-indigo-400/15 blur-3xl animate-float-slow"/>
+        <div aria-hidden className="absolute bottom-0 right-0 h-80 w-80 rounded-full bg-indigo-600/10 blur-3xl animate-float-reverse"/>
         <div className="container relative mx-auto px-4">
           <AboutSection
             image="/shiftrix-mover-and-packer.jpg"

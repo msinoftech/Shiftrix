@@ -2,7 +2,6 @@ import Image from "next/image";
 import type { Metadata } from "next";
 import Script from "next/script";
 import { APP_NAME, BASE_URL, contactInfo } from "@/lib/config";
-import ContactForm from "@/components/ContactForm";
 import { FaqSection } from "@/components/FaqSection";
 import PageHeader from "@/components/PageHeader";
 import Link from "next/link";
@@ -12,15 +11,15 @@ const { phone } = contactInfo;
   const phoneHref = `tel:${phone.replace(/[^+\d]/g, "")}`;
 
 export const metadata: Metadata = {
-    title: "Long-distance Movers and Packers On A Budget",
-    description: "At Shiftrix, you will find what you are looking for in long-distance movers, whether you are a professional, a family, or a business, with packing, loading, and transport for even small loads.",
+    title: `Long Distance Movers Calgary | Small & Full Loads ${APP_NAME}`,
+    description: "Plan your long-distance move from Calgary with Shiftrix. Explore shared-load, dedicated and full-service moving options across Canada. Get a free quote.",
     keywords: ["long distance movers", "best long distance movers", "affordable long distance movers", "top long distance movers", "moving companies long distance movers", "long distance movers for small loads", "full service long distance movers", "long distance movers and packers", "budget long distance movers", "one way long distance movers", "most reliable long distance movers"],
     alternates: {
         canonical: `${BASE_URL}/services/long-distance-movers`,
     },
     openGraph: {
-      title: "Long-distance Movers and Packers On A Budget",
-      description: "At Shiftrix, you will find what you are looking for in long-distance movers, whether you are a professional, a family, or a business, with packing, loading, and transport for even small loads.",
+      title: `Long Distance Movers Calgary | Small & Full Loads ${APP_NAME}`,
+      description: "Plan your long-distance move from Calgary with Shiftrix. Explore shared-load, dedicated and full-service moving options across Canada. Get a free quote.",
       url: `${BASE_URL}/services/long-distance-movers`,
       siteName: `${APP_NAME}`,
       images: [
@@ -28,7 +27,7 @@ export const metadata: Metadata = {
           url: `${BASE_URL}/long-distance-movers.jpg`,
           width: 1200,
           height: 630,
-          alt: "Long-distance Movers and Packers On A Budget",
+          alt: "best long distance movers",
         },
       ],
       locale: "en-CA",
@@ -36,20 +35,28 @@ export const metadata: Metadata = {
     },
     twitter: {
       card: "summary_large_image",
-      title: "Long-distance Movers and Packers On A Budget",
-      description: "At Shiftrix, you will find what you are looking for in long-distance movers, whether you are a professional, a family, or a business, with packing, loading, and transport for even small loads.",
+      title: `Long Distance Movers Calgary | Small & Full Loads ${APP_NAME}`,
+      description: "Plan your long-distance move from Calgary with Shiftrix. Explore shared-load, dedicated and full-service moving options across Canada. Get a free quote.",
       images: [`${BASE_URL}/long-distance-movers.jpg`],
     },    
 };
 
 const faqItems = [
     {
-        title: "Approximately how much does it cost to book a long-distance mover?",
-        content: "The average cost for long-distance moves (100 kilometres) in Calgary is $4,000-$5,500, depending on distance, weight, services provided, and any additional fees. Local, small moves can cost as little as $400 in, while long, significant moves can cost over $ 5,000.",
+        title: "Does Shiftrix transfer shipments to another truck in between?",
+        content: "No way. If your belongings are almost a full truck. Your shipment will move only in a Shiftrix-owned or -leased truck from source to destination. <br/>Only if you hire Shiftrix's shared moving service and your belongings are fewer than a truckload. But rarely, and in urgent cases, your shipment can be transferred to another truck with your approval only.",
     },
     {
-        title: "How to move household items hassle-free across Canada?",
-        content: "Apart from creating a simple checklist for decluttering and packing, and setting key deadlines, such as utility changes and address updates, you should look for a trusted long-distance moving service, as professional movers use secure packing methods, organised inventories, and confirmed schedules to move your belongings safely and on time anywhere in Canada.",
+        title: "How much does it cost to book a long-distance mover in Calgary?",
+        content: "Approximately $2000 initial cost. Then the add-on cost varies based on distance, weight, services and moving company. Hiring a shared long-distance moving service can be affordable for a small load. <br/> The average expense to hire a long-distance mover is between $3,000 and $5,000, but the cost may be higher based on the size of your belongings and service requirements.",
+    },
+    {
+        title: "How can Calgary homeowners move their household items hassle-free across Canada?",
+        content: "If you are moving a whole home, think and make a plan early. Create your own checklist that may include inventory calculation, budget, hiring a moving crew, starting decluttering, documentation, etc. <br/> Ensure that tasks are completed before moving day—they must be done. <br/> If you are moving a single or a few items, a shared moving service that includes packing, loading, and transport can be affordable. <br/> Last and most importantly, hire the trusted long-distance mover.",
+    },
+    {
+        title: "What should I look for when hiring a long-distance mover in Calgary?",
+        content: "First, confirm whether the company hauls your shipment itself or acts as a moving broker. Hiring a direct carrier—such as Shiftrix—keeps accountability in one place and avoids extra broker markups. <br/> Ask about their regular long-distance routes and the add-on services you need, including packing, loading, transport, and reassembly at your new home. Finally, get a detailed written estimate based on your inventory that clearly lists what is included, such as packing materials, transit, and coverage options.",
     },
 ];
 
@@ -60,8 +67,8 @@ const schemaData = {
             "@type": "WebPage",
             "@id": `${BASE_URL}/services/long-distance-movers/#webpage`,
             "url": `${BASE_URL}/services/long-distance-movers`,
-            "name": "Long-distance Movers and Packers On A Budget",
-            "description": "At Shiftrix, you will find what you are looking for in long-distance movers, whether you are a professional, a family, or a business, with packing, loading, and transport for even small loads.",
+            "name": `Calgary Long-distance Moving Company`,
+            "description": "Trust Shiftrix — we're experienced, professional and affordable. In Calgary, our team of long-distance movers can help you pack, load, and move—whether it's a small package, an entire home, or a business.",
             "isPartOf": {
               "@id": `${BASE_URL}/#website`
             },
@@ -82,9 +89,9 @@ const schemaData = {
         {
             "@type": "Service",
             "@id": `${BASE_URL}/services/long-distance-movers/#service`,
-            "name": "Long-distance Movers and Packers On A Budget",
+            "name": `Long Distance Movers Calgary | Small & Full Loads ${APP_NAME}`,
             "serviceType": "Long-distance Moving",
-            "description": "At Shiftrix, you will find what you are looking for in long-distance movers, whether you are a professional, a family, or a business, with packing, loading, and transport for even small loads.",
+            "description": "Plan your long-distance move from Calgary with Shiftrix. Explore shared-load, dedicated and full-service moving options across Canada. Get a free quote.",
             "url": `${BASE_URL}/services/long-distance-movers`,
             "provider": {
               "@id": `${BASE_URL}/#business`
@@ -175,7 +182,7 @@ export default function LongDistanceMoversPage() {
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-10">
                 {/* Left Image */}
                 <div className="relative">
-                    <Image src="/long-distance-movers-1.jpg" alt="best long distance movers" width={600} height={400} className="w-full h-full rounded-xl shadow-md object-cover"/>
+                    <Image src="/long-distance-movers-1.jpg" alt="Calgary long distance mover" width={600} height={400} className="w-full h-full rounded-xl shadow-md object-cover"/>
                 </div>
 
                 {/* Right Content */}
@@ -183,9 +190,9 @@ export default function LongDistanceMoversPage() {
                     <h2 className="text-2xl md:text-3xl font-bold">Why We’re the Trusted Long-Distance Movers in Calgary.</h2>
                     <p>It is more than just delivering the boxes.  Our team makes a plan with demands, ensuring that the protection is high, and stays in touch for clear communication. At every step of the move, Calgarians feel how we are treating their belongings.</p>
 
-                    <p>We shared every update from pickup to delivery, so the move stays predictable. </p>
+                    <p>We share every update from pickup to delivery, so the move stays predictable. </p>
 
-                    <p>Shifrix's crew is known for professional packing, disassembly, reassembly, and secure loading for the miles ahead. </p>
+                    <p>Shiftrix's crew is known for professional packing, disassembly, reassembly, and secure loading for the miles ahead. </p>
 
                     <p>A clean estimate and clear timelines maintain trust throughout the journey; we do that.</p>
 
@@ -225,18 +232,17 @@ export default function LongDistanceMoversPage() {
 
     <section className="relative py-10 md:py-20">
         <div className="container mx-auto px-4 space-y-18">
-            
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-10">
                 {/* left Content */}
                 <div className="space-y-3">
-                    <h2 className="text-2xl md:text-3xl font-bold">Long Distance Moving Services to Meet Your Budget and Time Requirements:</h2>
+                    <h2 className="text-2xl md:text-3xl font-bold">Long-Distance Moving Options for Your Budget and Schedule</h2>
                     <p>When you choose Shiftrix, look at these options. We make it affordable and convenient for you.</p>
 
                     <div className="flex items-start gap-4 px-3 py-4 bg-white rounded-xl shadow hover:shadow-md transition">
                         <div className="w-2 h-2 min-w-2 min-h-2 bg-blue-600 mt-2 rounded-sm"></div>
                         <div>
-                            <h3 className="font-semibold">Shared Load</h3>
-                            <p>A cost-effective option for smaller loads, maybe slower, where you share transportation space and costs.</p>
+                            <h3 className="font-semibold">Shared-Load Moving for Small Loads</h3>
+                            <p>A cost-effective option for smaller long-distance moves, where you share truck space and transportation costs.</p>
                         </div>
                     </div>
                     
@@ -260,28 +266,27 @@ export default function LongDistanceMoversPage() {
                         <div className="w-2 h-2 min-w-2 min-h-2 bg-blue-600 mt-2 rounded-sm"></div>
                         <div>
                             <h3 className="font-semibold">Partial Load Long-Distance Moving</h3>
-                            <p>When your need is to move only selected items, such as furniture, appliances, and other boxes, rather than an entire household. It means you're paying only for the truck space that you need.</p>
+                            <p>Moving a few pieces of furniture, appliances or boxes rather than a whole household? Partial-load moving lets you pay for the truck space as much as you need.</p>
                         </div>
                     </div>
 
                 </div>
                 {/* right Image */}
                 <div className="relative">
-                    <Image src="/long-distance-movers-2.jpg" alt="affordable long distance movers" width={600} height={400} className="w-full h-full rounded-xl shadow-md object-cover"/>
+                    <Image src="/long-distance-movers-2.jpg" alt="Trusted long-distance mover calgary" width={600} height={400} className="w-full h-full rounded-xl shadow-md object-cover"/>
                 </div>
             </div>
-
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-10">
                 {/* left Image */}
                 <div className="order-2 md:order-1 flex-1">
-                    <Image src="/alberta-pickup-areas-map.webp" alt="top long distance movers" width={600} height={400} className="w-full h-full object-center rounded-xl shadow-md object-cover"/>
+                    <Image src="/alberta-pickup-areas-map.webp" alt="Map of Shiftrix pickup areas in Alberta." width={600} height={400} className="w-full h-full object-center rounded-xl shadow-md object-cover"/>
                 </div>
                 {/* right Content */}
                 <div className="order-1 md:order-2 flex-1 space-y-3">
                     <h2 className="text-2xl md:text-3xl font-bold">The Key Routes We Cover from Calgary</h2>
                     <p><b>Swiftly, speedily, and affordably,</b></p>
-                    <p>We build a personalised plan and estimate tailored to specific needs, timeline, and budget for any household or business, from Calgary to any location in Canada!</p>
+                    <p>Planning an interprovincial move. We build a moving plan around your destination, pickup location, load size, schedule and budget.</p>
                     <p>No Way! Moving shouldn’t be a hassle—do it the smart way with Trusted Movers!</p>
 
                     <p><b>Pick Up Area:</b></p>
